@@ -1,6 +1,6 @@
 # indiaval
 
-![Tests](https://github.com/greeshmagowdaa4-lgtm/indiaval/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/greeshmagowda47/indiaval/actions/workflows/tests.yml/badge.svg)
 [![PyPI](https://img.shields.io/pypi/v/indiaval)](https://pypi.org/project/indiaval/)
 ![Python](https://img.shields.io/pypi/pyversions/indiaval)
 
@@ -15,7 +15,7 @@ pip install indiaval
 To work on the code locally:
 
 ```bash
-git clone https://github.com/greeshmagowdaa4-lgtm/indiaval.git
+git clone https://github.com/greeshmagowda47/indiaval.git
 cd indiaval
 pip install -e .
 ```
